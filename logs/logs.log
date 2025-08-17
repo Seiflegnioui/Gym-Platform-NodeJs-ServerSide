@@ -1,0 +1,7 @@
+{type:database},{location:server.js,{error:MongooseServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017},{date:Mon Oct 28 2024 23:39:00 GMT+0100 (GMT+01:00)}
+{type:signup},{location:authController.js/signup,{error:TypeError: Cannot read properties of undefined (reading 'filename')},{date:Mon Oct 28 2024 23:45:39 GMT+0100 (GMT+01:00)}
+{type:signup},{location:authController.js/signup,{error:TypeError: Cannot read properties of undefined (reading 'filename')},{date:Mon Oct 28 2024 23:48:02 GMT+0100 (GMT+01:00)}
+{type:database},{location:server.js,{error:MongooseServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017},{date:Tue Oct 29 2024 20:15:45 GMT+0100 (GMT+01:00)}
+{type:database},{location:server.js,{error:MongooseServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017},{date:Tue Oct 29 2024 20:17:00 GMT+0100 (GMT+01:00)}
+{type:admin middleware},{location:adminMiddleware.js,{error:MongoServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017},{date:Wed Oct 30 2024 00:13:56 GMT+0100 (GMT+01:00)}
+{type:admin middleware},{location:adminMiddleware.js,{error:MongoServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017},{date:Wed Oct 30 2024 00:14:16 GMT+0100 (GMT+01:00)}
